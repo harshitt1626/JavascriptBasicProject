@@ -1,0 +1,31 @@
+body{
+   width: 100vw;
+   height: 100vh;
+   overflow: hidden;
+}
+h2{
+    width: 100%;
+    background-color: aquamarine;
+    margin: 2px;
+    /* transition: 0.3s linear; */
+}
+.sec-1 p{
+    display: none;
+    
+}
+.sec-2 p{
+    display: none;
+}
+.sec-3 p{
+    display: none;
+}
+ .animation.sec-1 p{
+    display: block;
+}
+ .animation.sec-2 p{
+    display: block;
+}
+ .animation.sec-3 p{
+ display: block;
+}
+

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css">
+    <script src="./form.js" defer></script>
+</head>
+<body>
+    <h1>Student Admission Form</h1>
+    <form>
+        <div class="name-con">
+         <label for="username">Name:</label>    <!--when we write label tag then in "for" and input "id" must be same... -->
+        <input id="username" name="user" value=""  type="text" placeholder="Enter your name">
+        </div>
+        <div class="password-con">
+            <label for="password">Password:</label>
+            <input id="password" name="pass" value="" type="password" placeholder="Enter password">
+        </div>
+        <div class="email-con">
+            <label for="email">Email:</label>
+            <input id="email" name="pass" value="" type="email" placeholder="Enter your email id">
+        </div>
+            <button id="submitbtn">Submit</button>
+    </form>
+    
+</body>
+</html>

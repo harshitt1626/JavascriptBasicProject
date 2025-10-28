@@ -1,0 +1,76 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr  1fr  1fr ;
+    width: 100%;
+    max-width: 800px;
+    height: 500px;
+    text-align: center;
+    border: 10px solid black;
+    box-shadow: 0 0 10px black;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+   text-decoration: underline;
+   text-transform: uppercase;
+   font-family: 'Times New Roman', Times, serif;
+}
+
+button:hover{
+    cursor:pointer;
+}
+#red{
+    background-color: red;
+    font-size: 22px;
+    font-weight: 600;
+}
+#white{
+    background-color: white;
+    color: black;
+     font-size: 22px;
+    font-weight: 600;
+}
+#royal_blue{
+    background-color: blue;
+     font-size: 22px;
+    font-weight: 600;
+}
+#yellow{
+    background-color: yellow;
+     font-size: 22px;
+    font-weight: 600;
+}
+#green{
+    background-color: green;
+     font-size: 22px;
+    font-weight: 600;
+}
+#grey{
+    background-color: grey;
+     font-size: 22px;
+    font-weight: 600;
+}
+#orange{
+    background-color: orange;
+     font-size: 22px;
+    font-weight: 600;
+    
+}
+#peacock_green{
+    background-color: rgb(6, 61, 6);
+     font-size: 22px;
+    font-weight: 600;
+}
+#pink{
+    background-color: pink;
+     font-size: 22px;
+    font-weight: 600;
+}
+

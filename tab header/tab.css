@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+.con{
+    height: 400px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: blue;
+    text-align: center;
+    font-size: 22px;
+}
+nav{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+   
+    
+}
+nav button{
+    appearance: none;
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    padding: 20px;
+    width: 100%;
+    /* background-color: red; */
+}
+
+#firstnav{
+    background-color: red;
+    height: 100%;
+}
+#secnav{
+    background-color: green;
+    height: 100%;
+}
+#thirdnav{
+    background-color: pink;
+    height: 100%;
+}
+#fourthnav{
+    background-color: orange;
+    height: 100%;
+}
+

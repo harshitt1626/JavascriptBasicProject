@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="game.css">
+    <script src="game.js" defer></script>
+</head>
+<body>
+     <h1>Guess the Random Number</h1>
+
+  <div class="container">
+    <p>Enter the number of attempts you want to make:</p>
+    <input type="number" id="maxAttempts" placeholder="Number of attempts" />
+    <button id="startButton">Start Game</button>
+
+    <div id="gameArea" style="display:none; margin-top: 20px;">
+      <p>Guess a number between 1 and 100:</p>
+      <input type="number" id="userGuess" placeholder="Enter your guess" />
+      <button id="gussedButton">Submit Guess</button>
+      <p id="feedback"></p>
+      <p>Attempts left: <span id="attemptsLeft"></span></p>
+    </div>
+  </div>
+
+    
+</body>
+</html>

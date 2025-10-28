@@ -1,0 +1,28 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    place-items: center;
+    display: grid;
+    
+}
+
+span{
+    display: block;
+    width: 40px;
+    height: 5px;
+    background-color: black;
+    margin: 3px 0px;
+    transition: 0.3s  linear;    
+   
+}
+ .animation #bar1{
+    transform: translate(0 , 11px) rotate(45deg);
+}
+ .animation #bar2{
+    opacity: 0%;
+}
+ .animation #bar3{
+    transform: translate(0 , -5px) rotate(-45deg);
+}
+

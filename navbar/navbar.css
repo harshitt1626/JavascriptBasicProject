@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: rgb(208, 203, 203);
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 7px 0px black;
+}
+.pagenames{
+    display: none;
+}
+.nav-toggle{
+    display: none;
+}
+.barname{
+    font-size: 23px;
+    font-weight: 600;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     letter-spacing: 3px;
+    text-shadow:0px 5px 5px  black ;
+}
+.barname > span{
+    color:#49A6E9;
+}
+.pagename{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+.pagename a{
+    text-decoration: none;
+    color: black;
+   letter-spacing: 3px;
+   font-size: 18px;
+}
+.socialtags{
+     display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+.socialtags a{
+    color:#49A6E9 ;
+}
+
+@media screen and (min-width:57px ) and (max-width: 820px){
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: rgb(208, 203, 203);
+}
+
+.socialtags , .pagename{
+    display: none;
+}
+
+nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 7px 0px black;
+    width: 100vw;
+   
+    
+
+}
+.nav-bar{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.nav-toggle{
+    display: block;
+    appearance: none;
+    background-color: transparent;
+    border: none;
+    color: #49A6E9;
+    font-size: 22px;
+    transition: 0.3s  linear; 
+       
+}
+.animation{
+    transform: rotate(90deg);
+    
+} 
+.pagenames{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.5s ease-out;
+   
+}
+.pagenames a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;  
+}
+.contain{
+    margin-top: 30px;
+}
+
+
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="loginUI.css">
+    <script src="loginUI.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body style="overflow-x: hidden;">
+    <div class="logincon">
+       <button class="body-loginbtn">Login</button>
+    </div>
+     <div class="main" style="height: 100vh; display: flex; align-items: center; justify-items: center; width: 100%; background: rgba(0,0,0, 0.7); position: fixed; top: 0; left: 0; z-index: 1;">
+        <div class="main-con">
+        <div class="img-con"><img src="image.png" alt=""></div>
+        <i class="fa-solid fa-xmark" title="Close"></i>
+       <form action="">
+        <div class="username-con">
+        <label for="user">Username</label>
+        <input type="text" id="user" name="username" placeholder="Enter Username" required>
+        </div>
+        <div class="passcon">
+            <label for="pass">Password</label>
+        <input type="password" id="pass" name="password" placeholder="Enter Password" required >
+        </div>
+        <div class="sec-loginbtn"><button class="loginbtn">Login</button></div>
+        <p class="remember"><input type="checkbox"> Remember me</p>
+        <div class="footer">
+            <button class="cancelbtn">Cancel</button>
+            <p class="forgot">Forgot <a href="">password?</a></p>
+        </div>
+       </form>
+    </div>
+     </div>    
+</body>
+</html>

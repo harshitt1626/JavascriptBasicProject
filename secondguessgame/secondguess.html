@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess</title>
+    <link rel="stylesheet" href="secondguess.css">
+    <script src="secondguess.js" defer></script>
+</head>
+<body>
+    <h1>Predict the random number</h1>
+    <div class="main-con">
+        <h2>Enter the number of attempts you wants</h2>
+        <input type="number" id="maxAttempts" min="0" placeholder="Enter the number of attempts" required>
+        <button id="startbtn">Start Game</button>
+        <div class="second-con">
+            <h2>Guess the number between 1 to 100</h2>
+        <input type="number" id="predictnum" min="1" max="100" placeholder="Enter your predict number" required>
+        <button id="submitbtn">Submit Guess</button>
+        <p id="display"></p>
+        <p >Attempts left: <span id="attemptsLeft"></span></p>
+        </div>
+    </div>
+
+    
+</body>
+</html>

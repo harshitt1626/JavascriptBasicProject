@@ -1,0 +1,36 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+.sec{
+    appearance: none;
+    outline: none;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    font-size: 20px;
+    text-align: start;
+   
+}
+.panel{
+    /* padding:  0; */
+    padding-left: 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+}
+.sec::after{
+    content: "\002B";
+    float: right;
+    font-size: 20px;
+    clear: both;
+}
+.active::after {
+    content: "\2212";
+}

@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: scroll;
+}
+.signbtn{
+    margin: 20px 10px;
+    position: fixed;
+}
+.signbtn button{
+    padding: 15px 30px;
+    color: white;
+    appearance: none;
+    border: none;
+    background-color:#2196F3;
+    border-radius: 5px;
+    font-size: 22px;
+}
+.main-con{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    display: none;
+}
+.mainn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-con{
+   width: 600px;
+   max-width: 100%;
+   background: #2196F3;
+  
+  
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#email{
+    width: calc(100% - 20px);
+}
+#pass{
+    width: calc(100% - 20px);
+}
+#reppass{
+    width: calc(100% - 20px);
+}
+hr{
+    padding-left: 0px;
+}
+

@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     display: flex;
+       height: 100vh;
+       align-items:center;
+       justify-content: center;
+}
+.main{
+    width: 100%;
+    max-width: 625px;
+    height: 500px;
+    margin: 0 auto;
+    background-color: blue;
+    border-radius: 45px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+[type="text"]{
+    padding: 8px 15px;
+    outline: none;
+    border: none;
+}
+.button{
+    appearance: none;
+    padding: 10px 15px;
+    outline: none;
+    background-color: brown;
+    border: none;
+    border-radius: 15px;
+
+}
+.button:hover{
+    cursor: pointer;
+    background-color: blueviolet;
+    color: white;
+}
+[type="text"]:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}

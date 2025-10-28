@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="signup.css">
+    <script src="signup.js" defer></script>
+</head>
+<body>
+    <div class="signbtn">
+        <button>Sign Up</button>
+    </div>
+   <div class="main-con">
+    <div class="form-con"> 
+        <form action="" style="width: 100%; background: yellow;">
+            <h1 style=" padding: 20px 0px 10px 20px;">Sign Up</h1>
+            <p style=" padding: 0px 0px 10px 20px;">Please fill in this form to create an account.</p>
+            <p style="border: 1px solid rgb(158, 155, 155);"></p>
+            <div style="display: flex;flex-direction: column; padding:20px 0px 10px 20px; font-size: 20px; font-weight: bold;">
+               <label for="email">Email</label>
+               <input type="email" id="email" name="email" required placeholder="Enter Email" style="padding: 5px 10px;">
+           </div>
+           <div style="display: flex; flex-direction: column; padding:10px 0px 10px 20px; font-size: 20px; font-weight: bold;">
+             <label for="pass">Password</label>
+            <input type="password" id="pass" name="password" required placeholder="Enter Password" style="padding: 5px 10px;">
+           </div>
+           <div style="display: flex; flex-direction: column;padding:10px 0px 10px 20px;font-size: 20px; font-weight: bold;">
+             <label for="reppass">Repeat Password</label>
+            <input type="password" id="reppass" name="reppassword" required placeholder="Repeat Password" style="padding: 5px 10px;">
+           </div>
+           <div class="checkbox" style=" padding:10px 0px 10px 20px;"> <input type="checkbox"> Remember me</div>
+           <p style="padding:10px 0px 10px 20px;">By creating an account you agree to our <a href="">Terms & Privacy</a>.</p>
+           <div class="btns" style="width: 100%;  display: flex; padding:10px 20px 10px 20px;">
+            <button id="canbtn" style="width: 100%;"  >Cancel</button>
+            <button id="sigbtn" style="width: 100%;">Sign Up</button>
+           </div>
+        </form>
+    </div>
+   </div>
+    
+</body>
+</html>

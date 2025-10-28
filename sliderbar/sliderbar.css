@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: rgb(208, 203, 203);
+}
+.slider-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 385px;
+    transform:  translateX(-100%);
+    height: 100vh;
+    background-color: blueviolet;
+    overflow: hidden;
+    transition: transform 0.3s linear;
+  
+  
+  
+}
+.display{
+    transform: translateX(0%);
+    
+}
+.con{
+    width: 100%;
+}
+.nav-bar{
+    
+     display: flex;
+     flex-direction: row;
+     width: 100%;
+     justify-content: space-between;
+     align-items: center;
+     padding: 20px;
+   
+}
+.nav-toggle{
+    position: fixed;
+    right: 3%;
+    top: 3%;
+    font-size: 30px;
+    appearance: none;
+    background: transparent;
+    border: none;
+    color:#49A6E9;
+   animation: zoomInOut 1s linear infinite;
+
+}
+@keyframes zoomInOut{
+    from{
+        scale:100%;
+    }
+    to{
+        scale:150%
+    }
+
+}
+.barname{
+    font-size: 23px;
+    font-weight: 600;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     letter-spacing: 3px;
+    text-shadow:0px 5px 5px  black ;
+  
+   
+}
+.barname > span{
+    color:#49A6E9;
+
+}
+.pagenames{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;  
+}
+.pagenames a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;  
+    padding: 20px;
+    width: 100%;
+}
+.pagenames a:hover{
+    background-color:black ;
+    color: white;
+}
+.socialtags{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 20px;
+    color: red;
+    padding: 20px;
+    text-decoration: none;
+    background-color: black;
+    
+}
+.cross{
+    appearance: none;
+    border: none;
+    font-size: 23px;
+    background-color: transparent;
+    color: black;
+    transition: all 0.3s linear;
+}
+.cross:hover{
+    color: red;
+   transform: rotate(360deg);
+    
+
+}

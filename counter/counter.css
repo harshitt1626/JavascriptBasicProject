@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+.btns{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+p{
+    padding: 10px;
+}
+button{
+    appearance: none;
+    padding: 5px 10px;
+}

@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr  1fr  1fr ;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    border: 10px solid black;
+    box-shadow: 0 0 10px black;
+}
+button:hover{
+    cursor:pointer;
+}
+#red{
+    background-color:red;
+}
+#green{
+    background-color: green;
+}
+#yellow{
+    background-color: yellow;
+}
+#blue{
+    background-color: blue;
+}
+#brown{
+    background-color: brown;
+}
+#white{
+    background-color: white;
+}
+#black{
+    background-color: black;
+    color: white;
+}
+#pink{
+    background-color: pink;
+}
+#orange{
+    background-color: orange;
+}
+#grey{
+    background-color: grey;
+}
